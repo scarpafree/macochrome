@@ -109,7 +109,7 @@ export default defineConfig(({ mode }) => {
         },
         // preview: {
         //     host: true,
-        //     allowedHosts: ['node17.botkeep.cloud'],
+        //     allowedHosts: true,
         // },
         build: {
             outDir: 'dist',
