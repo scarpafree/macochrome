@@ -109,7 +109,7 @@ export default defineConfig(({ mode }) => {
         },
         // preview: {
         //     host: true,
-        //     allowedHosts: ['<your_tailscale_hostname>'], // e.g. pi5.tailf5f622.ts.net
+        //     allowedHosts: ['node17.botkeep.cloud'],
         // },
         build: {
             outDir: 'dist',
