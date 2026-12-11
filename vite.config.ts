@@ -91,7 +91,6 @@ export default defineConfig(({ mode }) => {
             ],
         },
         server: {
-            allowedHosts: true,
             proxy: {
                 [DEV_API_PREFIX]: {
                     target: DEV_API_TARGET,
@@ -109,8 +108,8 @@ export default defineConfig(({ mode }) => {
             },
         },
         // preview: {
-        //     allowedHosts: true,
         //     host: true,
+        //     allowedHosts: ['<your_tailscale_hostname>'], // e.g. pi5.tailf5f622.ts.net
         // },
         build: {
             outDir: 'dist',
