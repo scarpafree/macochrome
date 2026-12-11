@@ -91,7 +91,7 @@ export default defineConfig(({ mode }) => {
             ],
         },
         server: {
-            allowedHosts: ['node17.botkeep.cloud'],
+            allowedHosts: true,
             proxy: {
                 [DEV_API_PREFIX]: {
                     target: DEV_API_TARGET,
